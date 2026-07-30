@@ -1,0 +1,5 @@
+id,section_node_id,seq,action,instrument_type,instrument_ref,date_raw,date_iso,parse_status,raw_fragment
+1,58,1,unknown,state_statute,1.59(J),,,partial,ORC 1.59(J)
+2,60,1,unknown,state_statute,1.58,,,partial,ORC 1.58
+3,63,1,unknown,state_statute,1.49,,,partial,ORC 1.49
+4,64,1,unknown,state_statute,1.50,,,partial,ORC 1.50

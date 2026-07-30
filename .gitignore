@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Public mirror: the publisher's 3.5 MB JavaScript application bundle is their
+# proprietary code and is needed by nothing here. Kept out of the public repo.
+data/raw/_recon/aabc287bdb35b2f73a8a8ccef4e4a02e90e7930237b5ce7940a8659ab5d5cfd7.html

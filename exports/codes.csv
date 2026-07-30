@@ -1,0 +1,4 @@
+id,jurisdiction_id,title,doc_type,codified_through_raw,codified_through_ref,codified_through_date,source_url,fetched_at
+1,45,Municipal Code of Chicago,code_of_ordinances,"Current through Council Journal of March 18, 2026",,2026-03-18,https://codelibrary.amlegal.com/codes/chicago,2026-07-29T21:32:03+00:00
+2,45,Chicago Zoning Ordinance and Land Use Ordinance,code_of_ordinances,"Current through Council Journal of March 18, 2026",,2026-03-18,https://codelibrary.amlegal.com/codes/chicago,2026-07-29T21:32:03+00:00
+3,688,"Codified Ordinances of Mingo Junction, OH",code_of_ordinances,"Local legislation current through January 1, 2025  |  State legislation current through June 26, 2024",,2025-01-01,https://codelibrary.amlegal.com/codes/mingojunction,2026-07-29T19:37:01+00:00

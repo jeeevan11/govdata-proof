@@ -1,0 +1,8 @@
+contact_email: "specialistatseo@gmail.com"
+rate_limit_seconds: 2.5
+jitter_seconds_max: 1.0
+publisher_root: "https://codelibrary.amlegal.com"
+target_jurisdictions: []   # filled after Phase 1 selection, 25 slugs
+legistar_rate_limit_seconds: 2.5
+cache_dir: "data/raw"
+db_path: "data/ordinances.db"

@@ -1,0 +1,67 @@
+id,code_id,parent_id,depth,ordinal,level_label,number,heading,node_uid,source_url
+1,1,,0,0,OTHER,,MUNICIPAL CODE OF CHICAGO,0-0-0-2595356,https://codelibrary.amlegal.com/codes/chicago
+2,1,,0,1,TITLE,1,GENERAL PROVISIONS,0-0-0-2595415,https://codelibrary.amlegal.com/codes/chicago
+3,1,,0,2,TITLE,2,CITY GOVERNMENT AND ADMINISTRATION,0-0-0-2595960,https://codelibrary.amlegal.com/codes/chicago
+4,1,,0,3,TITLE,3,REVENUE AND FINANCE,0-0-0-2605375,https://codelibrary.amlegal.com/codes/chicago
+5,1,,0,4,TITLE,4,"BUSINESSES, OCCUPATIONS AND CONSUMER PROTECTION",0-0-0-2608639,https://codelibrary.amlegal.com/codes/chicago
+6,1,,0,5,TITLE,5,HOUSING AND ECONOMIC DEVELOPMENT,0-0-0-2638859,https://codelibrary.amlegal.com/codes/chicago
+7,1,,0,6,TITLE,6,HUMAN RIGHTS*,0-0-0-2639746,https://codelibrary.amlegal.com/codes/chicago
+8,1,,0,7,TITLE,7,HEALTH AND SAFETY,0-0-0-2700755,https://codelibrary.amlegal.com/codes/chicago
+9,1,,0,8,TITLE,8,"OFFENSES AFFECTING PUBLIC PEACE, MORALS AND WELFARE",0-0-0-2643197,https://codelibrary.amlegal.com/codes/chicago
+10,1,,0,9,TITLE,9,"VEHICLES, TRAFFIC AND RAIL TRANSPORTATION",0-0-0-2645032,https://codelibrary.amlegal.com/codes/chicago
+11,1,,0,10,TITLE,10,"STREETS, PUBLIC WAYS, PARKS, AIRPORTS AND HARBORS",0-0-0-2649869,https://codelibrary.amlegal.com/codes/chicago
+12,1,,0,11,TITLE,11,UTILITIES AND ENVIRONMENTAL PROTECTION,0-0-0-2653760,https://codelibrary.amlegal.com/codes/chicago
+13,1,,0,12,TITLE,12,RESERVED,0-0-0-2657548,https://codelibrary.amlegal.com/codes/chicago
+14,1,,0,13,TITLE,13,BUILDINGS AND CONSTRUCTION,0-0-0-2657549,https://codelibrary.amlegal.com/codes/chicago
+15,1,,0,14,TITLE,14,RESERVED*,0-0-0-2660325,https://codelibrary.amlegal.com/codes/chicago
+16,1,,0,15,TITLE,14A,ADMINISTRATIVE PROVISIONS OF THE CHICAGO CONSTRUCTION CODES*,0-0-0-2660327,https://codelibrary.amlegal.com/codes/chicago
+17,1,,0,16,TITLE,14B,BUILDING CODE*,0-0-0-2662022,https://codelibrary.amlegal.com/codes/chicago
+18,1,,0,17,TITLE,14C,CONVEYANCE DEVICE CODE*,0-0-0-2668895,https://codelibrary.amlegal.com/codes/chicago
+19,1,,0,18,TITLE,14E,ELECTRICAL CODE*,0-0-0-2669467,https://codelibrary.amlegal.com/codes/chicago
+20,1,,0,19,TITLE,14F,FIRE PREVENTION CODE*,0-0-0-2672389,https://codelibrary.amlegal.com/codes/chicago
+21,1,,0,20,TITLE,14G,FUEL GAS CODE*,0-0-0-2673072,https://codelibrary.amlegal.com/codes/chicago
+22,1,,0,21,TITLE,14M,MECHANICAL CODE*,0-0-0-2673085,https://codelibrary.amlegal.com/codes/chicago
+23,1,,0,22,TITLE,14N,2022 ENERGY TRANSFORMATION CODE*,0-0-0-2673097,https://codelibrary.amlegal.com/codes/chicago
+24,1,,0,23,TITLE,14P,PLUMBING CODE*,0-0-0-2699354,https://codelibrary.amlegal.com/codes/chicago
+25,1,,0,24,TITLE,14R,BUILDING REHABILITATION CODE*,0-0-0-2673631,https://codelibrary.amlegal.com/codes/chicago
+26,1,,0,25,TITLE,14X,MINIMUM REQUIREMENTS FOR EXISTING BUILDINGS*,0-0-0-2675119,https://codelibrary.amlegal.com/codes/chicago
+27,1,,0,26,TITLE,15,FIRE PREVENTION,0-0-0-2676643,https://codelibrary.amlegal.com/codes/chicago
+28,1,,0,27,TITLE,16,LAND USE,0-0-0-2680177,https://codelibrary.amlegal.com/codes/chicago
+29,1,,0,28,TITLE,17,CHICAGO ZONING ORDINANCE,0-0-0-2680928,https://codelibrary.amlegal.com/codes/chicago
+30,1,,0,29,TITLE,18,BUILDING INFRASTRUCTURE,0-0-0-2685165,https://codelibrary.amlegal.com/codes/chicago
+31,1,,0,30,APPENDIX,TO,THE MUNICIPAL CODE OF CHICAGO (RESERVED)*,0-0-0-2693221,https://codelibrary.amlegal.com/codes/chicago
+32,1,,0,31,OTHER,,TABLES,0-0-0-2693223,https://codelibrary.amlegal.com/codes/chicago
+33,2,,0,0,OTHER,,CHICAGO ZONING ORDINANCE AND LAND USE ORDINANCE,0-0-0-48006,https://codelibrary.amlegal.com/codes/chicago
+34,2,,0,1,TITLE,16,LAND USE,0-0-0-48013,https://codelibrary.amlegal.com/codes/chicago
+35,2,,0,2,TITLE,17,CHICAGO ZONING ORDINANCE,0-0-0-48750,https://codelibrary.amlegal.com/codes/chicago
+36,3,,0,0,OTHER,,"CODIFIED ORDINANCES OF THE VILLAGE OF MINGO JUNCTION, OHIO",0-0-0-27,https://codelibrary.amlegal.com/codes/mingojunction
+37,3,,0,1,OTHER,,CERTIFICATION,0-0-0-58,https://codelibrary.amlegal.com/codes/mingojunction
+38,3,,0,2,OTHER,,DIRECTORY OF OFFICIALS,0-0-0-116,https://codelibrary.amlegal.com/codes/mingojunction
+39,3,,0,3,EDITORS_NOTE,,EDITOR'S NOTE,0-0-0-297,https://codelibrary.amlegal.com/codes/mingojunction
+40,3,,0,4,OTHER,,COMPARATIVE SECTION TABLE,0-0-0-312,https://codelibrary.amlegal.com/codes/mingojunction
+41,3,,0,5,PART,ONE,ADMINISTRATIVE CODE,0-0-0-483,https://codelibrary.amlegal.com/codes/mingojunction
+42,3,,0,6,PART,THREE,TRAFFIC CODE,0-0-0-3170,https://codelibrary.amlegal.com/codes/mingojunction
+43,3,,0,7,PART,FIVE,GENERAL OFFENSES CODE,0-0-0-7763,https://codelibrary.amlegal.com/codes/mingojunction
+44,3,,0,8,PART,SEVEN,BUSINESS REGULATION CODE,0-0-0-12867,https://codelibrary.amlegal.com/codes/mingojunction
+45,3,,0,9,PART,NINE,"STREETS, UTILITIES AND PUBLIC SERVICES CODE",0-0-0-13703,https://codelibrary.amlegal.com/codes/mingojunction
+46,3,,0,10,PART,ELEVEN,PLANNING AND ZONING CODE,0-0-0-14830,https://codelibrary.amlegal.com/codes/mingojunction
+47,3,,0,11,PART,THIRTEEN,BUILDING CODE,0-0-0-14850,https://codelibrary.amlegal.com/codes/mingojunction
+48,3,,0,12,PART,FIFTEEN,FIRE PREVENTION CODE,0-0-0-15713,https://codelibrary.amlegal.com/codes/mingojunction
+49,3,41,1,0,TITLE,ONE,General Provisions,0-0-0-540,https://codelibrary.amlegal.com/api/section-toc/67975346/
+50,3,41,1,1,TITLE,THREE,Legislative,0-0-0-795,https://codelibrary.amlegal.com/api/section-toc/67975346/
+51,3,41,1,2,TITLE,FIVE,Administrative,0-0-0-887,https://codelibrary.amlegal.com/api/section-toc/67975346/
+52,3,41,1,3,TITLE,SEVEN,Judicial,0-0-0-2075,https://codelibrary.amlegal.com/api/section-toc/67975346/
+53,3,41,1,4,TITLE,NINE,Taxation,0-0-0-2129,https://codelibrary.amlegal.com/api/section-toc/67975346/
+54,3,49,2,0,CHAPTER,101,Codified Ordinances,0-0-0-549,https://codelibrary.amlegal.com/api/section-toc/67975347/
+55,3,49,2,1,CHAPTER,103,Official Standards,0-0-0-742,https://codelibrary.amlegal.com/api/section-toc/67975347/
+56,3,49,2,2,CHAPTER,107,Open Meetings,0-0-0-767,https://codelibrary.amlegal.com/api/section-toc/67975347/
+57,3,54,3,0,SECTION,101.01,Designation; citation; headings.,0-0-0-578,https://codelibrary.amlegal.com/codes/mingojunction/latest/mingojunction_oh/0-0-0-549
+58,3,54,3,1,SECTION,101.02,General definitions.,0-0-0-584,https://codelibrary.amlegal.com/codes/mingojunction/latest/mingojunction_oh/0-0-0-549
+59,3,54,3,2,SECTION,101.03,Rules of construction.,0-0-0-634,https://codelibrary.amlegal.com/codes/mingojunction/latest/mingojunction_oh/0-0-0-549
+60,3,54,3,3,SECTION,101.04,Revivor; effect of amendment or repeal.,0-0-0-667,https://codelibrary.amlegal.com/codes/mingojunction/latest/mingojunction_oh/0-0-0-549
+61,3,54,3,4,SECTION,101.05,Construction of section references.,0-0-0-686,https://codelibrary.amlegal.com/codes/mingojunction/latest/mingojunction_oh/0-0-0-549
+62,3,54,3,5,SECTION,101.06,Conflicting provisions.,0-0-0-697,https://codelibrary.amlegal.com/codes/mingojunction/latest/mingojunction_oh/0-0-0-549
+63,3,54,3,6,SECTION,101.07,Determination of legislative intent.,0-0-0-711,https://codelibrary.amlegal.com/codes/mingojunction/latest/mingojunction_oh/0-0-0-549
+64,3,54,3,7,SECTION,101.08,Severability.,0-0-0-728,https://codelibrary.amlegal.com/codes/mingojunction/latest/mingojunction_oh/0-0-0-549
+65,3,54,3,8,SECTION,101.09,Transition from City to Village; interpretation.,0-0-0-731,https://codelibrary.amlegal.com/codes/mingojunction/latest/mingojunction_oh/0-0-0-549
+66,3,54,3,9,SECTION,101.99,General penalty.,0-0-0-734,https://codelibrary.amlegal.com/codes/mingojunction/latest/mingojunction_oh/0-0-0-549

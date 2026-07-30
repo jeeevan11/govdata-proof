@@ -1,0 +1,104 @@
+# History-note fixture corpus
+#
+# PROVENANCE -- READ THIS BEFORE TRUSTING THESE STRINGS
+#
+# These are NOT harvested specimens. The brief asked for 40-60 real history
+# strings collected from 5+ towns during Phase 0. That corpus does not exist,
+# because the crawl was stopped at the legality gate (see FAILURES.md section 2)
+# after retrieving only nine documents, none of which carry an ordinance
+# citation -- they are the Ohio administrative boilerplate chapter, whose
+# citations are to the Ohio Revised Code.
+#
+# So this file contains:
+#   [A]  the eight worked examples specified in the brief's Appendix A, which
+#        are the client's own statement of the expected parses;
+#   [B]  documented format variants of those shapes -- punctuation,
+#        capitalisation, ordering and chaining differences that American Legal
+#        codes are known to use -- written to exercise the parser's branches;
+#   [C]  the two parenthetical shapes actually observed in the real pages we did
+#        retrieve, marked OBSERVED;
+#   [D]  negative cases: strings that must NOT be read as legislative events.
+#
+# Nothing here is presented as evidence of what this publisher emits at scale.
+# Groups [B] and [D] are engineering test input, not field data. Any coverage
+# percentage computed over this file measures the parser against the
+# specification, NOT against the publisher. That distinction is preserved
+# everywhere it is reported.
+
+# ---- [A] brief Appendix A, expected parses asserted in tests/test_history.py
+Ord. 2437, passed 6-15-1998
+Am. Ord. 3102, passed 9-2-2014
+Ord. 84-12, passed 3-6-84
+Am. Ord. 2019-42, passed 6-3-19
+'74 Code, § 92.15
+Res. 88-104, passed 11-1-88
+Repealed by Ord. 2021-07, passed 2-16-21
+Coun. J. 5-18-16, p. 24131
+
+# ---- [B] format variants (engineering test input)
+# comma style
+Ord. No. 2024-17, passed 3-4-2024
+Ord. 1043, passed 12-1-1975
+Ordinance 55, passed 7-4-1901
+Ord. 2010-04, effective 1-1-11
+Ord. 812, passed Nov. 3, 1964
+Ord. 2024-17 § 2, passed March 4, 2024
+Ord. 96-14, approved 8-12-96
+# Ohio period style, extremely common in ALP codes
+Ord. 88-12. Passed 5-9-88.
+Ord. 2003-45. Passed 11-3-03.
+Ord. 1998-14 § 2. Passed 6-1-98.
+Res. 2015-3. Adopted 1-5-15.
+Res. 15-2015. Adopted 3-2-15.
+# year-first identifiers
+Ord. 12-1990, passed 4-2-90
+Ord. 55-1985, passed 9-3-85
+# letter suffixes and padding, which must survive verbatim
+Ord. 2019-42A, passed 6-3-19
+Ord. 007-22, passed 2-1-22
+# amendment verbs
+Am. Ord. 2021-6, passed 11-2-21
+Amended by Ord. 99-14, passed 10-5-99
+As amended by Ord. 2005-2, passed 4-4-05
+# repeal and renumber
+Repealed by Res. 77-2, adopted 6-30-77
+Renumbered by Ord. 2003-11, passed 4-1-03
+Rep. Ord. 2017-9, passed 8-7-17
+# added / enacted
+Added by Ord. 2020-15, passed 9-8-20
+Enacted by Ord. 1966-3, passed 5-2-66
+# prior code references
+1965 Code § 4-1
+Prior code § 4-4-010
+'82 Code § 5-1
+# charter
+Charter, § 3.05
+Charter § 12.1
+# Chicago council journal
+Amend Coun. J. 5-18-16, p. 24131, § 2
+Coun. J. 12-14-16, p. 42151, § 3
+Coun. J. 12-9-92, p. 25465
+# state statutes (recognised, deliberately not modelled as local events)
+ORC 1.42
+Ohio R.C. 731.23
+R.C. 4511.21
+# dates that must be rejected rather than guessed
+Ord. 96-3, passed 2-30-96
+Ord. 5, passed 1-1-2099
+Ord. 13-13, passed 13-1-13
+# instrument with no identifier
+Ord. passed 6-15-1998
+# identifier with no date
+Ord. 2018-3
+Res. 44
+
+# ---- [C] OBSERVED in real retrieved pages (Mingo Junction ch. 101)
+ORC 1.01
+ORC 1.02(F)
+
+# ---- [D] negative cases: must NOT become a legislative event
+See editor's note following this section
+EDITOR'S NOTE: In 1991 Mingo Junction changed from a City to a Village
+Cross-reference: see Chapter 501
+as defined in subsection (a)
+6
